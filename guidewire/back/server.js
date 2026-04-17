@@ -42,7 +42,7 @@ global.io = io; // Make io globally accessible to push logs from anywhere
 io.on("connection", (socket) => {
   console.log("⚡ Frontend Dashboard connected to Live Logs socket.");
 });
-
+// Phase 3 commit test
 server.listen(4000, () => {
   console.log("🚀 Server running on port 4000 with WebSockets enabled");
 });
